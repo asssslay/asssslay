@@ -105,8 +105,9 @@ const PROJECTS = [
   },
 ];
 
-// Shown three to a row in the README: Effect, t3code and tailwind-merge first, then the rest
-// by merged PR count. Cards without a logo use the owner's avatar.
+// Filled column by column in the README, three cards per column: Effect, t3code and
+// tailwind-merge in the first column, then the rest by merged PR count. Cards without a logo
+// use the owner's avatar.
 const CONTRIBUTIONS = [
   { owner: "Effect-TS", repo: "effect" },
   { owner: "pingdotgg", repo: "t3code" },
@@ -397,14 +398,15 @@ async function fetchContribution({ owner, repo, logo }, index) {
     countMergedPrs(owner, repo),
     logo ? logoDataUri(logo) : avatarDataUri(owner),
   ]);
-  return { owner, repo, merged, image, column: index % CONTRIB_PER_ROW };
+  return { owner, repo, merged, image, column: Math.floor(index / CONTRIB_PER_COLUMN) };
 }
 
 // Every card file is the same width so the README can show them at an equal percentage.
 // The visible card is narrower and shifted by column, which leaves equal gaps between cards.
-// Each card file is one third of the row (shown at 33.33% width in the README). The visible
-// card is shifted by column to leave equal gaps between cards.
-const CONTRIB_PER_ROW = 3;
+// Each card file is one third of the row (shown at 33.33% width in the README), so cards keep
+// their size with only two columns in use. The visible card is shifted by column to leave
+// equal gaps between cards.
+const CONTRIB_PER_COLUMN = 3;
 const CONTRIB_COLUMNS = 3;
 const CONTRIB_WIDTH = 340;
 const CONTRIB_GAP = 21;
