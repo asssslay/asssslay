@@ -115,6 +115,10 @@ Ruslana Avramova · from Ukraine 🇺🇦 · 5+ years of experience
 <a href="https://github.com/dcastil/tailwind-merge/pulls?q=is%3Apr+author%3Aasssslay+is%3Amerged"><img src="./profile/contrib/dcastil-tailwind-merge.svg" alt="dcastil/tailwind-merge" width="33.33%" /></a><a href="https://github.com/chakra-ui/zag/pulls?q=is%3Apr+author%3Aasssslay+is%3Amerged"><img src="./profile/contrib/chakra-ui-zag.svg" alt="chakra-ui/zag" width="33.33%" /></a>
 </p>
 
+<p>
+<a href="https://github.com/vuejs/core/pulls?q=is%3Apr+author%3Aasssslay+is%3Amerged"><img src="./profile/contrib/vuejs-core.svg" alt="vuejs/core" width="33.33%" /></a>
+</p>
+
 ---
 
 ## GitHub Activity
