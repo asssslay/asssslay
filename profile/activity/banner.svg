@@ -9,7 +9,7 @@
   <rect x="0.5" y="0.5" width="999" height="283" rx="12" fill="#211E1E" stroke="#3A3535"/>
   <rect x="0.5" y="0.5" width="999" height="283" rx="12" fill="url(#glow)"/>
   <text x="24" y="44" font-size="18" font-weight="600" fill="#CFCECD">Contribution activity</text>
-  <text x="24" y="66" font-size="12" fill="#656363">Dec 2025 – Dec 2026</text>
+  <text x="24" y="66" font-size="12" fill="#656363">Dec 2025 – Jan 2027</text>
   <text x="976" y="48" text-anchor="end" font-size="26" font-weight="700" fill="#CFCECD">142</text>
   <text x="976" y="68" text-anchor="end" font-size="12" fill="#656363">active days</text>
   <text x="868" y="48" text-anchor="end" font-size="26" font-weight="700" fill="#CFCECD">154</text>
@@ -388,6 +388,7 @@
   <rect x="961" y="148" width="14" height="14" rx="3" fill="#2C2828"/>
   <rect x="961" y="166" width="14" height="14" rx="3" fill="#2C2828"/>
   <rect x="961" y="184" width="14" height="14" rx="3" fill="#2C2828"/>
+  <rect x="961" y="202" width="14" height="14" rx="3" fill="#2C2828"/>
   <circle cx="29" cy="258" r="4" fill="#F4C2D7"/>
   <text x="40" y="263" font-size="12" fill="#8F8B8A">Most active in <tspan font-weight="600" fill="#CFCECD">March 2026</tspan> · 262 contributions</text>
   <text x="854" y="263" text-anchor="end" font-size="12" fill="#656363">Less</text>
